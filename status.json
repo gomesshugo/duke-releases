@@ -10,5 +10,15 @@
   "9a4a1a082914": {
     "ate": "2027-12-31",
     "plano": "ecommerce"
+  },
+  "c969d84268f9": {
+    "ate": "2027-12-31",
+    "plano": "gestor",
+    "mais": [
+      "empresa"
+    ],
+    "menos": [
+      "espiao"
+    ]
   }
 }
